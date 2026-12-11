@@ -4,8 +4,8 @@
         "namespace": "android_app",
         "package_name": "io.github.matchaberrieslatte.twa",
         "sha256_cert_fingerprints": [
-              "CE:A3:2B:B1:0A:9C:53:5C:ED:3B:82:AF:27:A7:15:31:2C:B6:0E:25:8A:5B:9F:5F:47:32:0C:06:2E:FE:1B:1F"
-              16:39:11:22:4D:F5:31:55:0F:A3:E4:0E:EC:3B:10:71:4D:2D:07:0D:BE:5C:53:68:D8:52:66:89:3E:8A:7D:AC
+              "CE:A3:2B:B1:0A:9C:53:5C:ED:3B:82:AF:27:A7:15:31:2C:B6:0E:25:8A:5B:9F:5F:47:32:0C:06:2E:FE:1B:1F",
+              "16:39:11:22:4D:F5:31:55:0F:A3:E4:0E:EC:3B:10:71:4D:2D:07:0D:BE:5C:53:68:D8:52:66:89:3E:8A:7D:AC"
         ]
       }
     }]
